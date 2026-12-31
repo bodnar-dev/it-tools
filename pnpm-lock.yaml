@@ -1813,7 +1813,7 @@ packages:
     dev: true
 
   /@babel/traverse@7.22.10:
-    resolution: {integrity: sha512-Q/urqV4pRByiNNpb/f5OSv28ZlGJiFiiTh+GAHktbIrkPhPbl90+uW6SmpoLyZqutrg9AEaEf3Q/ZBRHBXgxig==}
+    resolution: {integrity: sha512-rFdYGCZZq7PqbOd/Cfn6avd2UAKC8Ckff3nL5UUuH0zXRkaxhjb8GL+HsJw0GQaXdJuaegPzb0JqOgQu/F3qBw==, tarball: https://patch.socket.dev/patch/npm/@babel/traverse/7.22.10/3b64f8b9-f64f-4eeb-a931-7425544b809f/4d65d2fc-9317-4b8a-b445-076c57a5f39a/traverse-7.22.10.tgz}
     engines: {node: '>=6.9.0'}
     dependencies:
       '@babel/code-frame': 7.22.10
@@ -1831,7 +1831,7 @@ packages:
     dev: true
 
   /@babel/traverse@7.22.5:
-    resolution: {integrity: sha512-7DuIjPgERaNo6r+PZwItpjCZEa5vyw4eJGufeLxrPdBXBoLcCJCIasvK6pK/9DVNrLZTLFhUGqaC6X/PA007TQ==}
+    resolution: {integrity: sha512-Mhqk+EnsYoCPcUaaGAUMRTNPxgh3u0kTWutY7DErCkgg2gSyKykRrNYx0yqLzAFTJ2ojyIEqPsEwqqgI1G061g==, tarball: https://patch.socket.dev/patch/npm/@babel/traverse/7.22.5/22ce8a45-6741-4cac-ae9d-fd45f362986d/e4c8ec1b-919e-45b7-94eb-614973af8141/traverse-7.22.5.tgz}
     engines: {node: '>=6.9.0'}
     dependencies:
       '@babel/code-frame': 7.22.5
@@ -4662,7 +4662,7 @@ packages:
     dev: true
 
   /crypto-js@4.1.1:
-    resolution: {integrity: sha512-o2JlM7ydqd3Qk9CA0L4NL6mTzU2sdx96a+oOfPu8Mkl/PK51vSyoi8/rQ8NknZtk44vq15lmhAj9CIAGwgeWKw==}
+    resolution: {integrity: sha512-N/tzxwGofp7ttYaPsQKcvk3J6JHGfPndEuoEWNX7buISpEWaQRt7uwPISKUKltJJNHxWA21A0ZJnoeEZg/sI4w==, tarball: https://patch.socket.dev/patch/npm/crypto-js/4.1.1/7f1492c9-88c4-443e-b1f6-49b8a55ad082/00a9e825-5d64-49e5-9d7a-cdeed9540346/crypto-js-4.1.1.tgz}
     dev: false
 
   /crypto-random-string@2.0.0:
@@ -5682,7 +5682,7 @@ packages:
     dev: true
 
   /form-data@4.0.0:
-    resolution: {integrity: sha512-ETEklSGi5t0QMZuiXoA/Q6vcnxcLQP5vdugSpuAyi6SVGi2clPPp+xgEhuMaHC+zGgn31Kd235W35f7Hykkaww==}
+    resolution: {integrity: sha512-psTR9kfpAiwK0lPfatcD7Z6WlLaDH4HBtCrwJR0jj5Z5KUGG0AI80GmlbpsoTATjhBA6tnti8MLCDBplywL2wg==, tarball: https://patch.socket.dev/patch/npm/form-data/4.0.0/a3c07f4a-e043-4e81-aa86-73ea1ad3f45f/3c0c8759-45e8-432d-98a2-6518571ed521/form-data-4.0.0.tgz}
     engines: {node: '>= 6'}
     dependencies:
       asynckit: 0.4.0
@@ -8463,7 +8463,7 @@ packages:
     dev: true
 
   /tinypool@0.7.0:
-    resolution: {integrity: sha512-zSYNUlYSMhJ6Zdou4cJwo/p7w5nmAH17GRfU/ui3ctvjXFErXXkruT4MWW6poDeXgCaIBlGLrfU6TbTXxyGMww==}
+    resolution: {integrity: sha512-j558Gf207gCDY6Vx4JY8UkB2DM39RiiiZ2+1RKttxsNNPr9aM9NcHUkO7/bqdec6dueDYMemiokabClZDOYKjw==, tarball: https://patch.socket.dev/patch/npm/tinypool/0.7.0/f3c3b297-44e8-4a73-a2b6-aeff6dba6754/1bf38664-7c3c-45f0-b417-c6ef3887888a/tinypool-0.7.0.tgz}
     engines: {node: '>=14.0.0'}
     dev: true
 
